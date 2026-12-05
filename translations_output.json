@@ -1,0 +1,810 @@
+{
+  "model": "qwen2.5:7b-instruct-q5_K_M",
+  "fixed_params": {
+    "top_p": 0.95,
+    "seed": 42,
+    "num_predict": 128
+  },
+  "data": [
+    {
+      "id": 1,
+      "en": "The last straw breaks the camel's back.",
+      "tr": "Devenin belini kıran son saman çöpüdür.",
+      "T=0.1": "Son straw kertenkele sırtını kılar.",
+      "T=0.7": "Son straw kabuğun yarısını kılar.",
+      "T=1.2": "En son felce kelebeğin sırtını çeker."
+    },
+    {
+      "id": 2,
+      "en": "I don't know.",
+      "tr": "Bilmiyorum.",
+      "T=0.1": "Bilmiyorum.",
+      "T=0.7": "Bilmiyorum.",
+      "T=1.2": "Bilmiyorum."
+    },
+    {
+      "id": 3,
+      "en": "The candle went out by itself.",
+      "tr": "Mum kendiliğinden söndü.",
+      "T=0.1": "Kandil kendi başına söndü.",
+      "T=0.7": "Kandil kendi başına söndü.",
+      "T=1.2": "Öz.opensource.com kandil kendi kendine söndü."
+    },
+    {
+      "id": 4,
+      "en": "Ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty.",
+      "tr": "On, on bir, on iki, on üç, on dört, on beş, on altı, on yedi, on sekiz, on dokuz, yirmi.",
+      "T=0.1": "On, on bir, on iki, on üç, on dört, on beş, on altı, on yedi, on sekiz, on dokuz, yirmi.",
+      "T=0.7": "On, on bir, on iki, on üç, on dört, on beş, on altı, on yedi, on sekiz, on dokuz, yirmi.",
+      "T=1.2": "On, Onbir, Oniki, Üçünkutu, Dördünkutu, Beşünkutu, Altıün, Yediün, Sekizün, Dokuzün, Yirmi."
+    },
+    {
+      "id": 5,
+      "en": "In addition many groups have been formed so that the elderly can socialize with one another and remain active participants in American life.",
+      "tr": "Ek olarak yaşlılar birbirleriyle sosyalleşebilsin ve Amerikan hayatının aktif üyeleri olarak kalabilsinler diye birçok topluluk kurulmuştur.",
+      "T=0.1": "Ayrıca birçok grup kuruldu yaşlıların birbirleriyle交棒了，以下是我翻译的内容：\n\nAyrıca birçok grup kuruldu yaşlıların birbirleriyle sosyalize etmeleri ve Amerikan hayatında aktif katılımcı olmaları için.",
+      "T=0.7": "Ayrıca birçok grup kuruldu yaşlılar arasında iletişim kurabilmek ve Amerikan hayatında aktif katılımcı olmak için.",
+      "T=1.2": "İlerleyen yaşlıların birbirleriyle vakit geçirebilmeleri ve Amerikan hayatı içinde aktif katılımcılar olmaları amacıyla birçok grup da kurulmuştur."
+    },
+    {
+      "id": 6,
+      "en": "Some read books just to pass time.",
+      "tr": "Bazıları yalnızca zaman geçsin diye kitap okurlar.",
+      "T=0.1": "Zaman geçirmek için bazıları kitap okuyor.",
+      "T=0.7": "Zaman öldürmek için bazıları kitap okuyor.",
+      "T=1.2": "Zaman geçirme amacıyla bazıları kitap okuyuyor."
+    },
+    {
+      "id": 7,
+      "en": "He had dark brown hair.",
+      "tr": "Koyu kahverengi saçları vardı.",
+      "T=0.1": "Kahverengi saçlıydı.",
+      "T=0.7": "Kahverengi saçlıydı.",
+      "T=1.2": "Kahverengi saçlıydı."
+    },
+    {
+      "id": 8,
+      "en": "This ship is not fit for an ocean voyage.",
+      "tr": "Bu gemi okyanus yolculuğu için uygun değil.",
+      "T=0.1": "Bu gemi deniz yolculuğuna uygun değildir.",
+      "T=0.7": "Bu gemi deniz yolculuğuna uygun değil.",
+      "T=1.2": "Bu gemi deniz yolculuğuna uygun Değildir."
+    },
+    {
+      "id": 9,
+      "en": "It's this book.",
+      "tr": "Bu kitap.",
+      "T=0.1": "Bu kitap.",
+      "T=0.7": "Bu kitap.",
+      "T=1.2": "Bu kitap."
+    },
+    {
+      "id": 10,
+      "en": "Get ready for the trip at once.",
+      "tr": "Hemen yolculuğa hazırlan.",
+      "T=0.1": "Seyahata hazırsanız anlaşıldı.",
+      "T=0.7": "Seyahata hemen hazırlanın.",
+      "T=1.2": "Seyahata anlaşıldıktan sonra hazırlanın."
+    },
+    {
+      "id": 11,
+      "en": "The calculator on the table is mine.",
+      "tr": "Masanın üstündeki hesap makinesi benim.",
+      "T=0.1": "Masa上的计算器是我的。 (Düğme üzerindeki hesapmacı benim.)",
+      "T=0.7": "Masa üzerindeki hesaplamacı benim.",
+      "T=1.2": "Masa üzerindeki hesap makinesi benim."
+    },
+    {
+      "id": 12,
+      "en": "The lightning flashed.",
+      "tr": "Şimşek çaktı.",
+      "T=0.1": "Donatlık parladı.",
+      "T=0.7": "Bulgarış parlaytı.",
+      "T=1.2": "/lgaz koptu."
+    },
+    {
+      "id": 13,
+      "en": "Love is seeing her in your dreams.",
+      "tr": "Aşk onu rüyalarında görmektir.",
+      "T=0.1": "Sevgi, sizi gezmeyen onu görüyorsunuz.",
+      "T=0.7": "Sevgi, sizi gezmeyen onu gördüğünüz dreamedında.",
+      "T=1.2": "Sevgi, sizi gezmeyen onu see."
+    },
+    {
+      "id": 14,
+      "en": "No one wants to listen to my opinions.",
+      "tr": "Kimse benim fikirlerimi dinlemek istemiyor.",
+      "T=0.1": "Görüşlerime kulak asmak kimse istemez.",
+      "T=0.7": "İncelemelerime kulak asmak kimse yok.",
+      "T=1.2": "Müterchim fikirlerimı dinlemek istemiyor."
+    },
+    {
+      "id": 15,
+      "en": "I will teach you to play chess.",
+      "tr": "Sana satranç oynamayı öğreteceğim.",
+      "T=0.1": "Sizin şampsiye oyununu öğrenmeyi öğretirim.",
+      "T=0.7": "Sizin şampsiye oyununu öğreteceğim.",
+      "T=1.2": "Sizin şah mat oyunlarını öğrenmeye teşvik edeceğim."
+    },
+    {
+      "id": 16,
+      "en": "Do you know how to play chess?",
+      "tr": "Satranç oynamayı biliyor musun?",
+      "T=0.1": "Domino oyunu biliyor musun? (Note: There seems to be a mistake in the English sentence as it asks about chess but the Turkish translation refers to domino. The correct translation for chess should be \"satranç\".)\n\nTurkish: Satranç oyunu biliyor musun?",
+      "T=0.7": "Domino bilirsiniz? (Note: There seems to be a mistake in the translation as \"domino\" was used instead of \"sahiller\". The correct translation should be \"Sahil oyunu bilirsiniz?\")",
+      "T=1.2": "Dominasyon bilirsiniz?"
+    },
+    {
+      "id": 17,
+      "en": "These are very old books.",
+      "tr": "Bunlar çok eski kitaplar.",
+      "T=0.1": "Bu veryerken eski kitaplar.",
+      "T=0.7": "Bu veryerken eski kitaplar.",
+      "T=1.2": "Bu veryç very hikmetli kitaplar."
+    },
+    {
+      "id": 18,
+      "en": "These are my books.",
+      "tr": "Bunlar benim kitaplarım.",
+      "T=0.1": "Bunlar benim kitaplarım.",
+      "T=0.7": "Bunlar benim kitaplarım.",
+      "T=1.2": "Bu-kitaplарım."
+    },
+    {
+      "id": 19,
+      "en": "These are our books.",
+      "tr": "Bunlar bizim kitaplarımız.",
+      "T=0.1": "Bu kitaplarımız.",
+      "T=0.7": "Bunlar kitaplarımız.",
+      "T=1.2": "Bunlar kitaplarımız."
+    },
+    {
+      "id": 20,
+      "en": "These are my pencils.",
+      "tr": "Bunlar benim kalemlerim.",
+      "T=0.1": "Bu kalemlerim.",
+      "T=0.7": "Bu kalemlerim.",
+      "T=1.2": "Bu kylınim."
+    },
+    {
+      "id": 21,
+      "en": "These are on sale everywhere.",
+      "tr": "Bunlar her yerde satılıyor.",
+      "T=0.1": "Bu her yerde satışta.",
+      "T=0.7": "Bu her yerde satışta.",
+      "T=1.2": "Burada her yerde satışta."
+    },
+    {
+      "id": 22,
+      "en": "I like dogs.",
+      "tr": "Köpekleri severim.",
+      "T=0.1": "Köpekleri seviyorum.",
+      "T=0.7": "小狗好czyerim.",
+      "T=1.2": "Köpekler severim."
+    },
+    {
+      "id": 23,
+      "en": "Could you explain how the dishwasher works?",
+      "tr": "Bulaşık makinesinin nasıl çalıştığını anlatabilir misin?",
+      "T=0.1": "Tüketici elektronik cihaz nasıl çalıştığını açıklayabilir misiniz?",
+      "T=0.7": "Borçlu makinesi nasıl Çalıştığını açıklayabilir misiniz?",
+      "T=1.2": "皿刷ı fırını nasıl çalıştığını açıklayabilir miydınız?"
+    },
+    {
+      "id": 24,
+      "en": "He can't cope with difficult situations.",
+      "tr": "Zor durumlarla başa çıkamıyor.",
+      "T=0.1": "Zor durumlarla başa çıkamıyor.",
+      "T=0.7": "Zor durumlarla başa çıkamıyor.",
+      "T=1.2": "Zor durumlarla başa çıkamıyor."
+    },
+    {
+      "id": 25,
+      "en": "We must sleep at least seven hours a day.",
+      "tr": "Günde en az yedi saat uyumak zorundayız.",
+      "T=0.1": "Günlük en az yedi saat uyumalıyız.",
+      "T=0.7": "Günlük en az yedi saat uyumalıyız.",
+      "T=1.2": "Her gün en az yedi saat uyumalıyız."
+    },
+    {
+      "id": 26,
+      "en": "I like to play sport for fun not for competition.",
+      "tr": "Sporu rekabet için değil zevk için yapıyorum.",
+      "T=0.1": "Oyun oynamayı eğlence için seviyorum, yarışma için değil.",
+      "T=0.7": "Spor oynamayı eğlence için seviyorum, yarışma için değil.",
+      "T=1.2": "Spor oynarım eğlence için yarışma için değil."
+    },
+    {
+      "id": 27,
+      "en": "I don't speak Japanese.",
+      "tr": "Japonca konuşamıyorum.",
+      "T=0.1": "Japonca konuşmam.",
+      "T=0.7": "Japonca konuşmam.",
+      "T=1.2": "Yapayazi Japonca konuşmam."
+    },
+    {
+      "id": 28,
+      "en": "Only a few people showed up on time.",
+      "tr": "Yalnızca birkaç kişi vaktinde geldi.",
+      "T=0.1": "Sadece birkaç kişi zamanında geldi.",
+      "T=0.7": "Sadece birkaç kişi zamanında geldi.",
+      "T=1.2": "Sadece bir few people birkaç kişi zamanında geldi. -刚好修正表达以符合土耳其语的自然流畅性，正确的表达应为：Sadece birkaç kişi zamanında geldi."
+    },
+    {
+      "id": 29,
+      "en": "Only a few people understood me.",
+      "tr": "Sadece birkaç kişi beni anladı.",
+      "T=0.1": "Sadece birkaç kişi beni anladı.",
+      "T=0.7": "Sadece birkaç kişi beni anladı.",
+      "T=1.2": "Sadece bir few people kaçırildı.Correct: Sadece birkaç kişi beni anladı."
+    },
+    {
+      "id": 30,
+      "en": "Thanks to the amusement park built last year, the city has become popular.",
+      "tr": "Geçen sene kurulan lunapark sağolsun şehir popüler oldu.",
+      "T=0.1": "Geçen yıl kurulan eğlence parkı sayesinde şehir popülerleşmiştir.",
+      "T=0.7": "Geçen yıl kurulan mutfağın reasoniyle şehrin popüler olması oldu.",
+      "T=1.2": "Geçen yıl kurulan mutfağın reasoniyle şehrin popüler olması oldu."
+    },
+    {
+      "id": 31,
+      "en": "As long as you are with him, you can't be happy.",
+      "tr": "Onunla beraber olduğun sürece mutlu olamazsın.",
+      "T=0.1": "Onun yanındasınken mutlu olamazsın.",
+      "T=0.7": "O kadar kalınca onunla beraber mutlu olamazsın.",
+      "T=1.2": "O kadar kalınca onunla beraber mutlu olamazsın."
+    },
+    {
+      "id": 32,
+      "en": "It seems that the children will have to sleep on the floor.",
+      "tr": "Çocuklar yerde uyumak zorunda kalacaklar gibi.",
+      "T=0.1": "Çocuklar yerde uyuyacak gibi görünüyor.",
+      "T=0.7": "Çocuklar yerde uyuyacak gibi görünüyor.",
+      "T=1.2": "Çocuklar için ground'a yatmaları gerekmek诛似"
+    },
+    {
+      "id": 33,
+      "en": "I received an invitation.",
+      "tr": "Bir davetiye aldım.",
+      "T=0.1": "Convidateli aldım.",
+      "T=0.7": "Convidateli aldım.",
+      "T=1.2": "davet aldım"
+    },
+    {
+      "id": 34,
+      "en": "Although Go is probably the most popular Japanese game in my country, at most only a few university students know it.",
+      "tr": "Go büyük ihtimalle benim ülkemdeki en popüler Japon oyunu olsa da o bile bazı üniversite öğrencileri dışında pek bilinmiyor.",
+      "T=0.1": "Oyun, belki de ülkeyimde en popüler Japon oyunu olmasına rağmen, sadece bir dizi üniversite öğrencisi bunu biliyor.",
+      "T=0.7": "Oyun, belki de ülkeyimde en popüler Japon oyunu olmasına rağmen, sadece bir zamanlar bir dizi üniversite öğrencisi bunu biliyordu.",
+      "T=1.2": "Meski Go, ülkeyimde olası en popüler Japon oyunu olabilir, en çok sadece bazı üniversiteli öğrenci bunu biliyor."
+    },
+    {
+      "id": 35,
+      "en": "Do you know how to play mahjong?",
+      "tr": "Mahjong oynamayı biliyor musun?",
+      "T=0.1": "Maç **)&( Nasıl oynanır biliyor musun?",
+      "T=0.7": "Mahjong oyununu biliyor musun?",
+      "T=1.2": "Mahjong oyununu biliyor musun?"
+    },
+    {
+      "id": 36,
+      "en": "I am learning Japanese to play mahjong in Japan.",
+      "tr": "Japoncayı Japonya'da mahjong oynamak için öğreniyorum.",
+      "T=0.1": "Japonça öğreniyorum Japonya'da mahjong oynamak için.",
+      "T=0.7": "Japonca öğreniyorum Japonya'da mahjong oynamak için.",
+      "T=1.2": "Japon dilini öğreniyorum Japonya'da mahjonga oynayabilmek için."
+    },
+    {
+      "id": 37,
+      "en": "Do you have a match?",
+      "tr": "Ateşin var mı?",
+      "T=0.1": "Bir ayakma var mı?",
+      "T=0.7": "Bir yavaş_havekim?",
+      "T=1.2": "Bir alevliğiniz var mı?"
+    },
+    {
+      "id": 38,
+      "en": "Sam is two years younger than Tom.",
+      "tr": "Sam Tom'dan iki yaş küçük.",
+      "T=0.1": "Sam, Tom'dan iki yıl daha genç.",
+      "T=0.7": "Sam, Tom'dan iki yıl daha genç.",
+      "T=1.2": "Sam, Tom'dan iki yıl daha genç."
+    },
+    {
+      "id": 39,
+      "en": "Please sign your name here.",
+      "tr": "Lütfen burayı imzalayın.",
+      "T=0.1": "Buraya adınızı imzalayınız.",
+      "T=0.7": "Lütfen adını burada imzala.",
+      "T=1.2": "Lütfen adını burada imzala."
+    },
+    {
+      "id": 40,
+      "en": "Please sign here.",
+      "tr": "Lütfen burayı imzalayın.",
+      "T=0.1": "Lütfen burada imza atmaya.",
+      "T=0.7": "Lütfen burada imza atmak.",
+      "T=1.2": "Buraya lütfen imza atmayınız."
+    },
+    {
+      "id": 41,
+      "en": "It is considered impossible to travel back to the past.",
+      "tr": "Zamanda geçmişe seyahat etmenin imkansız olduğu düşünülüyor.",
+      "T=0.1": "Geçmişe geri seyahat edilme mümkün kabul edilmez.",
+      "T=0.7": "Geçmişe geri seyahat edilme düşünülmekte mümkün olmamaktadır.",
+      "T=1.2": "Geçmişe geri yolculuk yapılmak imkansız görülmektedir."
+    },
+    {
+      "id": 42,
+      "en": "John took a key out of his pocket.",
+      "tr": "John cebinden bir anahtar çıkardı.",
+      "T=0.1": "John cebinden bir anahtar çıkardı.",
+      "T=0.7": "John cebinden bir anahtar çıkardı.",
+      "T=1.2": "John cüzzamından bir anahtar çıkardı."
+    },
+    {
+      "id": 43,
+      "en": "John comes from Florida and his wife from California.",
+      "tr": "John Floridalı, karısı ise Kaliforniyalı.",
+      "T=0.1": "John Floridasından gelir ve eşinden Kaliforniasından.",
+      "T=0.7": "John Floridasdan gelir ve eşinden Kaliforniasa.",
+      "T=1.2": "John Floridi_FROM ve kocası Kaliforniya_FROM."
+    },
+    {
+      "id": 44,
+      "en": "John can't speak French well.",
+      "tr": "John, Fransızcayı iyi konuşamıyor.",
+      "T=0.1": "John Fransızca iyi konuşamaz.",
+      "T=0.7": "John Fransızca iyi konuşamaz.",
+      "T=1.2": "John Fransızca iyi konuşamaz."
+    },
+    {
+      "id": 45,
+      "en": "John drank many bottles of wine.",
+      "tr": "John birçok şişe şarap içti.",
+      "T=0.1": "John birçok şişeyi içti.",
+      "T=0.7": "John birçok fincan şarap içti.",
+      "T=1.2": "John birçokflatek瓶"
+    },
+    {
+      "id": 46,
+      "en": "John is cleverer than Bill.",
+      "tr": "John Bill'den daha zeki.",
+      "T=0.1": "John Bill'den daha akıllı.",
+      "T=0.7": "John Bill daha akılcı.",
+      "T=1.2": "John Bill'ten daha akıllı."
+    },
+    {
+      "id": 47,
+      "en": "John is more intelligent than Bill.",
+      "tr": "John Bill'den daha zeki.",
+      "T=0.1": "John daha akıllıdır Bill'e göre.",
+      "T=0.7": "John daha zekiysen Bill.",
+      "T=1.2": "John daha mantıklıysa Bill'ten."
+    },
+    {
+      "id": 48,
+      "en": "John took advantage of Bill's weakness.",
+      "tr": "John Bill'in zayıflığından istifade etti.",
+      "T=0.1": "Bill'in zayıflığını kullandı John.",
+      "T=0.7": "Bill'in zayıflığını kullandı John.",
+      "T=1.2": "Bill'in zayıflığını fırsat kaçırdı."
+    },
+    {
+      "id": 49,
+      "en": "John is not as old as Bill; he is much younger.",
+      "tr": "John Bill kadar yaşlı değil; çok daha genç.",
+      "T=0.1": "John Bill'e göre daha genç; çok daha gençtir.",
+      "T=0.7": "John Bill'e göre daha genç; çok daha gençtir.",
+      "T=1.2": "John Bill'in yaşısından çok daha gençtir; o,Bill'in yaşısından çok genç."
+    },
+    {
+      "id": 50,
+      "en": "John was in such a hurry that he had no time for talking.",
+      "tr": "John o kadar telaşlıydı ki konuşmaya vakti yoktu.",
+      "T=0.1": "John konuşmak için zamanı olmamakla birlikte çok sevdiği bir hırslıydı.",
+      "T=0.7": "John konuşmak için zamanı yok kadar hırslıydı.",
+      "T=1.2": "John konuşmaya bile zamanı olmaz kadar hızla geçti."
+    },
+    {
+      "id": 51,
+      "en": "John is familiar with the business.",
+      "tr": "John işe aşina.",
+      "T=0.1": "John işi bilinçli olarak yakalar.",
+      "T=0.7": "John işi bilinçli olarak yakalar.",
+      "T=1.2": "John işemainwindowfully熟练地敲击Enter键，提交了这份翻译任务。约翰 işi tanınır."
+    },
+    {
+      "id": 52,
+      "en": "I know one of them but not the other.",
+      "tr": "Birini tanıyorum da ötekini değil.",
+      "T=0.1": "Birini biliyorum ama diğeriyle tanışmamışım.",
+      "T=0.7": "Birini biliyorum ama diğeri bilmiyorum.",
+      "T=1.2": "Bir tanesini biliyorum, diğeri ise biliyor değilim."
+    },
+    {
+      "id": 53,
+      "en": "He caused his parents a lot of anxiety.",
+      "tr": "Ailesini çok endişelendirdi.",
+      "T=0.1": "Anne babasına çok endişe verdi.",
+      "T=0.7": "Ebeveynlerine çok endişe verdi.",
+      "T=1.2": "İşleri annesi ve babasına çok endişeli halleri aldı."
+    },
+    {
+      "id": 54,
+      "en": "Plain white paper will do.",
+      "tr": "Sadece beyaz kağıt yeterli.",
+      "T=0.1": "PLAIN WHITE PAPERA KULLANILACAKSA YETER.",
+      "T=0.7": "Sıfırıncı renkli kağıt yeter.",
+      "T=1.2": "Beyaz makulayiş papirüs yeter."
+    },
+    {
+      "id": 55,
+      "en": "Feeling chilly, I turned on the heater.",
+      "tr": "Üşüyüp ısıtıcıyı açtım.",
+      "T=0.1": "Sıcaklık hissetmedim, ısıtıcıyı açtım.",
+      "T=0.7": "Soğuk hissetmekten dolayı, kütensiyeri açtım.",
+      "T=1.2": "Soğuk hissetmek üzereyken, kотya açtım."
+    },
+    {
+      "id": 56,
+      "en": "Nagasaki, where I was born, is a beautiful port city.",
+      "tr": "Doğduğum yer olan Nagasaki, güzel bir liman kentidir.",
+      "T=0.1": "Doğduğunuz Nagasaki, güzel bir liman şehri.",
+      "T=0.7": "Doğduğunuz Nagasaki, güzel bir liman şehri olarak bilinir.",
+      "T=1.2": "Nagasaki, där doğdum, güzel bir port şehridir."
+    },
+    {
+      "id": 57,
+      "en": "It's getting cloudy.",
+      "tr": "Hava bulutlanıyor.",
+      "T=0.1": "Bu bulutlu oluyor.",
+      "T=0.7": "Bulutlu hale geliyor.",
+      "T=1.2": "Yağmurlu oluyor."
+    },
+    {
+      "id": 58,
+      "en": "Would you mind turning down the radio?",
+      "tr": "Pardon ama radyoyu kısabilir misin acaba?",
+      "T=0.1": "Radyo sesini düşürürseniz mutlaka mı?",
+      "T=0.7": "Radyoyu kısaca istemey yardımı cou?",
+      "T=1.2": "Radyoyu indirmek istemiyor musunuz?"
+    },
+    {
+      "id": 59,
+      "en": "A healthy man does not know the value of health.",
+      "tr": "Sağlıklı olan adam sağlığın değerini bilmez.",
+      "T=0.1": "Sağlıklı bir adam sağlığına değdiğini bilmez.",
+      "T=0.7": "Sağlıklı bir adam sağlığına değdiğini bilmez.",
+      "T=1.2": "Sağlıklı bir adam sağlıktan değdiğini bilmemez."
+    },
+    {
+      "id": 60,
+      "en": "He lived in a small town nearby.",
+      "tr": "Yakınlardaki küçük bir kasabada yaşıyordu.",
+      "T=0.1": "Yakın bir küçük kasabada yaşadı.",
+      "T=0.7": "Yakın bir küçük kasabada yaşadı.",
+      "T=1.2": "Bir😃 arkça küçük kasabada yaşadı."
+    },
+    {
+      "id": 61,
+      "en": "Will you join our club?",
+      "tr": "Kulübe katılmaz mısın?",
+      "T=0.1": "Klubumuzu katılabilecek misiniz?",
+      "T=0.7": "Üye olmak isteyelim mi?",
+      "T=1.2": "Bizi değiştirme kulübimize katılacaksınız?"
+    },
+    {
+      "id": 62,
+      "en": "Hope is not a strategy.",
+      "tr": "Ummak bir strateji değildir.",
+      "T=0.1": "Umut bir strateji değildir.",
+      "T=0.7": "Umut bir strateji değildir.",
+      "T=1.2": "Uygulama bir umut değildir."
+    },
+    {
+      "id": 63,
+      "en": "I bought it for 10 dollars.",
+      "tr": "Onu on dolara aldım.",
+      "T=0.1": "Onu 10 dolarlık fiyatta satın aldım.",
+      "T=0.7": "Onu 10 dolarlık fiyatta satın aldım.",
+      "T=1.2": "Onu 10 dolarlık fiyatla satın aldım."
+    },
+    {
+      "id": 64,
+      "en": "Hello, how are you?",
+      "tr": "Merhaba, nasılsın?",
+      "T=0.1": "Merhaba, nasılsın?",
+      "T=0.7": "Merhaba, nasılsın?",
+      "T=1.2": "Merhaba, nasılsın?"
+    },
+    {
+      "id": 65,
+      "en": "Hi, how's it going?",
+      "tr": "Merhaba, nasılsın?",
+      "T=0.1": "Merhaba, nasılsın?",
+      "T=0.7": "Merhaba, nasılsın?",
+      "T=1.2": "Merhaba, nasılsın?"
+    },
+    {
+      "id": 66,
+      "en": "Hi, how are you?",
+      "tr": "Merhaba, nasılsın?",
+      "T=0.1": "Merhaba, nasılsın?",
+      "T=0.7": "Merhaba, nasılsın?",
+      "T=1.2": "Merhaba, nasılsın?"
+    },
+    {
+      "id": 67,
+      "en": "In America, cars drive on the right side of the road.",
+      "tr": "Amerika'da arabalar yolun sağ tarafını kullanırlar.",
+      "T=0.1": "Amerika'da aralar sola tırmanır.",
+      "T=0.7": "Amerika'da aralar sola tırmanır.",
+      "T=1.2": "Amerika'da aralar sola tırmanır."
+    },
+    {
+      "id": 68,
+      "en": "I sometimes wonder if I am a girl.",
+      "tr": "Bazen bir kız mıyım diye merak ediyorum.",
+      "T=0.1": "Sıklıkla kendimi bir kız olarak düşünmekteyim.",
+      "T=0.7": "İnceLENEN zamanlar kendi benim bir kız mı olduğumu merak ederim.",
+      "T=1.2": "usercontent sometimesondererim ki ben bir kızım."
+    },
+    {
+      "id": 69,
+      "en": "Let's not exaggerate the facts.",
+      "tr": "Gerçekleri abartmayalım.",
+      "T=0.1": "Fakat gerçeği fazlaca vurgulmayalım.",
+      "T=0.7": "Gerçekleri fazlaca vurgulmayalım.",
+      "T=1.2": "İşlerin ötesine gitmeyelim."
+    },
+    {
+      "id": 70,
+      "en": "Don't worry, everything will be OK.",
+      "tr": "Üzülmeyin, her şey düzelecek.",
+      "T=0.1": "Varmışım, her şey iyi olacak.",
+      "T=0.7": "Verolayım, her şey iyi çıkacak.",
+      "T=1.2": "Tevsiyecilir, her şey yolunda gidecek."
+    },
+    {
+      "id": 71,
+      "en": "It was only a joke.",
+      "tr": "Bu sadece bir şakaydı.",
+      "T=0.1": "Sadece bir şakaydı.",
+      "T=0.7": "Sadece bir şakaydı.",
+      "T=1.2": "Sadece bir şakaydı."
+    },
+    {
+      "id": 72,
+      "en": "Keep the change.",
+      "tr": "Üstü kalsın.",
+      "T=0.1": "Bırakıver.",
+      "T=0.7": "Bırakın değişiklik.",
+      "T=1.2": "Değişkeni sakla."
+    },
+    {
+      "id": 73,
+      "en": "These games are listed under the adult category.",
+      "tr": "Bu oyunlar yetişkin kategorisi altında listelenmiş.",
+      "T=0.1": "Bu oyunlar yetişkin kategorisinde listelenmiştir.",
+      "T=0.7": "Bu oyunlar yetişkin kategorisinde listelenmiştir.",
+      "T=1.2": "Bu oyunlar yetişkin kategorisinde listelendi."
+    },
+    {
+      "id": 74,
+      "en": "I like candlelight.",
+      "tr": "Mum ışığını severim.",
+      "T=0.1": "Candleliğe sararım.",
+      "T=0.7": "Candlelı ışığı seviyorum.",
+      "T=1.2": "Candleoglusu severim."
+    },
+    {
+      "id": 75,
+      "en": "I don't like you anymore.",
+      "tr": "Artık seni sevmiyorum.",
+      "T=0.1": "Seni artık sevmiyorum.",
+      "T=0.7": "Sizleri artık sevmiyorum.",
+      "T=1.2": "Sizimi daha çok sevmiyorum."
+    },
+    {
+      "id": 76,
+      "en": "I don't love you anymore.",
+      "tr": "Artık seni sevmiyorum.",
+      "T=0.1": "Seni artık sevmiyorum.",
+      "T=0.7": "Seni artık sevmiyorum.",
+      "T=1.2": "Seni artık sevmiyorum."
+    },
+    {
+      "id": 77,
+      "en": "I no longer love you.",
+      "tr": "Artık seni sevmiyorum.",
+      "T=0.1": "Seni artık sevmiyorum.",
+      "T=0.7": "Seni artık sevmiyorum.",
+      "T=1.2": "Seni artık sevmiyorum."
+    },
+    {
+      "id": 78,
+      "en": "I don't like school.",
+      "tr": "Okulu sevmiyorum.",
+      "T=0.1": "Okulü severim.",
+      "T=0.7": "Okulumu severim.",
+      "T=1.2": "Okul goodağım."
+    },
+    {
+      "id": 79,
+      "en": "Do you like rap?",
+      "tr": "Rap sever misin?",
+      "T=0.1": "Rap好喜欢？ (This is a direct translation attempt but Turkish does not use \"好喜欢\" as it is Chinese. A correct Turkish translation would be: Rap好喜好吗？ but this is not natural. The natural way would be: Sen rapı seviyor musun? )",
+      "T=0.7": "Rapı beğeniyorsunuz?",
+      "T=1.2": "Hip hopları sever misiniz?"
+    },
+    {
+      "id": 80,
+      "en": "I liked this film.",
+      "tr": "Bu filmi sevdim.",
+      "T=0.1": "Bu filmi beğenmişim.",
+      "T=0.7": "Bu filmi beğendim.",
+      "T=1.2": "Bu filmi beğendim."
+    },
+    {
+      "id": 81,
+      "en": "I like maths.",
+      "tr": "Matematiği severim.",
+      "T=0.1": "Matematik severim.",
+      "T=0.7": "Matematik severim.",
+      "T=1.2": "Ben matematik severim."
+    },
+    {
+      "id": 82,
+      "en": "I like math.",
+      "tr": "Matematiği severim.",
+      "T=0.1": "Ben matematik severim.",
+      "T=0.7": "Matematik severim.",
+      "T=1.2": "Matematik severim."
+    },
+    {
+      "id": 83,
+      "en": "I like mathematics.",
+      "tr": "Matematiği severim.",
+      "T=0.1": "Matematik severim.",
+      "T=0.7": "Ben matematikten seviyorum.",
+      "T=1.2": "Ben matematikten seviyorum."
+    },
+    {
+      "id": 84,
+      "en": "I stopped smoking.",
+      "tr": "Sigara içmeyi bıraktım.",
+      "T=0.1": "Sigara bıraktım.",
+      "T=0.7": "Dontuk başardım.",
+      "T=1.2": "Tütün bıraktım."
+    },
+    {
+      "id": 85,
+      "en": "I'm giving up smoking.",
+      "tr": "Sigara içmeyi bıraktım.",
+      "T=0.1": "Sigara içmeyi bırakıyorum.",
+      "T=0.7": "Tütün bırakıyorum.",
+      "T=1.2": "Ziadeniyet bırakıyorum."
+    },
+    {
+      "id": 86,
+      "en": "I quit smoking.",
+      "tr": "Sigara içmeyi bıraktım.",
+      "T=0.1": "Sigara bıraktım.",
+      "T=0.7": "Tercih etmedim sigara içmek.",
+      "T=1.2": "Dontoprum."
+    },
+    {
+      "id": 87,
+      "en": "I've given up smoking.",
+      "tr": "Sigara içmeyi bıraktım.",
+      "T=0.1": "Sigara bıraktım.",
+      "T=0.7": "Gıdaptan kurtuldum.",
+      "T=1.2": "Dontoozum upsiyorum."
+    },
+    {
+      "id": 88,
+      "en": "Best regards to your father.",
+      "tr": "Babana en iyi dileklerimle.",
+      "T=0.1": "En iyi dileklerle babanıza.",
+      "T=0.7": "Başarı蹴鞠",
+      "T=1.2": "Beyin sizin babınıza."
+    },
+    {
+      "id": 89,
+      "en": "I walked alone.",
+      "tr": "Tek başıma yürüdüm.",
+      "T=0.1": "Ben yalnızca yürüdüm.",
+      "T=0.7": "Benzem yalnızca yürüdüm.",
+      "T=1.2": "Tek kellesinde yürüdüm."
+    },
+    {
+      "id": 90,
+      "en": "Close the door, please.",
+      "tr": "Kapıyı kapatın, lütfen.",
+      "T=0.1": "kapıyı kapatır mısınız.",
+      "T=0.7": "kapıyı kapatır mısınız.",
+      "T=1.2": "kapıyı kapatır mısınız."
+    },
+    {
+      "id": 91,
+      "en": "Is early medieval glass production a continuation of Roman glass technology?",
+      "tr": "Erken Ortaçağ cam üretimi Roma cam teknolojisinin bir devamı mıdır?",
+      "T=0.1": "İleri medeniyet cam üretiminin Roma cam teknolojisinin bir devamı mıdır?",
+      "T=0.7": "İleri medeniyet eserleri üretimi, Romen glaziyer teknolojisinin devamı mıdır?",
+      "T=1.2": "Erken ort köklu kahverengi üretim, Romalı kahverengi teknolojisinin bir uzantisı mıydı?"
+    },
+    {
+      "id": 92,
+      "en": "Understanding you is really very hard.",
+      "tr": "Seni anlamak gerçekten çok zor.",
+      "T=0.1": "Sizleri anlamak gerçekten çok zor.",
+      "T=0.7": "Sizleri anlamak gerçekten çok zor.",
+      "T=1.2": "Sizleri anlama gerçekten çok zor."
+    },
+    {
+      "id": 93,
+      "en": "Yesterday was my seventeenth birthday.",
+      "tr": "Dün on yedinci doğum günümdü.",
+      "T=0.1": "Dün on yedi岁的生日是我过的。- 更正为：Dün on yedimı olduğım günü yaşadım.",
+      "T=0.7": "Kalenin on yediinci doğum günüydü.",
+      "T=1.2": "Kırk birinci doğum günümüceleği oldu."
+    },
+    {
+      "id": 94,
+      "en": "How was the universe formed?",
+      "tr": "Evren nasıl oluştu?",
+      "T=0.1": "Universe'nin nasıl oluştu?",
+      "T=0.7": "Universe nasıl oluştu?",
+      "T=1.2": "universe'nin nasıl oluştuğu?"
+    },
+    {
+      "id": 95,
+      "en": "The amount of smoke that comes out of an electronic cigarette isn't bad at all.",
+      "tr": "Elektronik sigaradan çıkan duman miktarı hiç fena değil.",
+      "T=0.1": "Elektrikli sigaradan çıkan buharın miktarı tam anyolik olmaz.",
+      "T=0.7": "Elektrikli sigaradan çıkan asansın miktarı tamamen iyi.",
+      "T=1.2": "Elektrikli sigaradan çıkan gökler havası kesinlikle kötü değil."
+    },
+    {
+      "id": 96,
+      "en": "I perceive myself as my own god.",
+      "tr": "Kendimi kendi tanrım olarak görüyorum.",
+      "T=0.1": "Kendimi kendi tanrım olarak algılarım.",
+      "T=0.7": "Ben kendimi kendi tanrım olarak görüyorum.",
+      "T=1.2": "Ben kendimi kendi tanrım olarak algılamışım."
+    },
+    {
+      "id": 97,
+      "en": "I was caught in a shower on my way home.",
+      "tr": "Eve dönerken yağmura yakalanmıştım.",
+      "T=0.1": "Ev yolculuğum boyunca bir dушa yakalan歪了",
+      "T=0.7": "Ev yolculuğum boyunca bir dardan yakalananım.",
+      "T=1.2": "Ev yolculuğum boyunca bir duchya yakalandım."
+    },
+    {
+      "id": 98,
+      "en": "I was caught in the rain on my way home.",
+      "tr": "Eve dönerken yağmura yakalanmıştım.",
+      "T=0.1": "Ev yolculuğum boyunca yağmura yakalan|intım.",
+      "T=0.7": "Ev yolculuğum boyunca yağmura düşürüldüm.",
+      "T=1.2": "Ev yolculuğum boyunca yağmura tutuldum."
+    },
+    {
+      "id": 99,
+      "en": "I would love to write hundreds of sentences on Tatoeba, but I've got things to do.",
+      "tr": "Tatoeba'ya yüzlerce cümle yazmak isterdim ama yapmam gereken şeyler var.",
+      "T=0.1": "Tatoeba'da yüzlerce cümle yazmak isteyeceklerim, ama yapmam gerekenlerim var.",
+      "T=0.7": "Tatoeba'da yüzlerce cümle yazmak isteyecek oldum, ama yapmam gerekenler var.",
+      "T=1.2": "Tatoeba'da yüzlerce cümle yazmak çok isteyip istemem, ama yapmama sırası olanları var."
+    },
+    {
+      "id": 100,
+      "en": "I'm sorry I'm so late.",
+      "tr": "Geç kaldığım için üzgünüm.",
+      "T=0.1": "Üzgünüm çok geç geldim.",
+      "T=0.7": "Özür dilerim ki ben bu kadar geç geldim.",
+      "T=1.2": "Bence ben çok geç geldim."
+    }
+  ]
+}

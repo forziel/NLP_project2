@@ -1,0 +1,84 @@
+{
+  "model": "qwen2.5:7b-instruct-q5_K_M",
+  "fixed_params": {
+    "top_p": 0.95,
+    "seed": 42,
+    "num_predict": 128
+  },
+  "test_1_temperature_comparison": {
+    "scores": {
+      "T=0.1": {
+        "BLEU": 18.3,
+        "chrF": 32.92,
+        "METEOR": 27.85
+      },
+      "T=1.2": {
+        "BLEU": 7.67,
+        "chrF": 29.05,
+        "METEOR": 28.99
+      }
+    },
+    "sentences": [
+      {
+        "id": 1,
+        "en": "The last straw breaks the camel's back.",
+        "tr": "Devenin belini kıran son saman çöpüdür.",
+        "T=0.1": "Turkish: Son straw camleyi yorar. \n\nNote: In Turkish, the idiom is often expressed as \"Son straw camleyi yorar\" or \"Son straw camleyi kılar.\" Both are correct, but \"yorar\" is more commonly used.",
+        "T=1.2": "Son straw beyine çarpar."
+      },
+      {
+        "id": 2,
+        "en": "I don't know.",
+        "tr": "Bilmiyorum.",
+        "T=0.1": "Turkish: Biliyorum değil.",
+        "T=1.2": "Türkçe: Biliyorım. (If you meant to say \"I don't know,\" the correct translation is: Bunu bilmiyorum. or Ben bunu biliyorum değilim.)\n\nIn Turkish, \"Biliyorım\" means \"I know.\" To convey \"I don't know,\" you would say \"Bunu bilmiyorum\" if you are talking about a specific thing or \"Ben bunu biliyorum değilim\" is also correct."
+      },
+      {
+        "id": 3,
+        "en": "The candle went out by itself.",
+        "tr": "Mum kendiliğinden söndü.",
+        "T=0.1": "Turkish: Çöpçeğin kendi başına söndü. \n\nNote: In Turkish, \"candle\" is often translated as \"çöpçeğ\" in this context, which is a diminutive form often used for small, handheld candles. If you are referring to a larger candle, you might use \"candle\" as \"candle\" in Turkish, which is \"şampanya\" or \"şam\". The phrase \"by itself\" is translated as \"kendi başına\".",
+        "T=1.2": "Turkish: Şemsiye kendi başına söndü."
+      },
+      {
+        "id": 4,
+        "en": "Ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty.",
+        "tr": "On, on bir, on iki, on üç, on dört, on beş, on altı, on yedi, on sekiz, on dokuz, yirmi.",
+        "T=0.1": "On, on bir, on iki, on üç, on dört, on beş, on altı, on yedi, on sekiz, on dokuz, yirmi.",
+        "T=1.2": "Turkish: On, on bir, on iki, üç on, dördon, beş on, altı on, yedihon,sekizon, dokuzon, yirmi."
+      },
+      {
+        "id": 5,
+        "en": "In addition many groups have been formed so that the elderly can socialize with one another and remain active participants in American life.",
+        "tr": "Ek olarak yaşlılar birbirleriyle sosyalleşebilsin ve Amerikan hayatının aktif üyeleri olarak kalabilsinler diye birçok topluluk kurulmuştur.",
+        "T=0.1": "Ayrıca, yaşlıların birbirleriyle交棒给另一代人相互社交并且在美国生活中保持活跃参与的老年团体也形成了很多。 \n\n更自然的表达方式可以是：\nAyrıca, yaşlıların birbirleriyle社交并且保持活跃参与美国生活的老年团体也已经形成了很多，以便他们能够相互社交。",
+        "T=1.2": "Ek olarak, yaşlıların birbirleriyle交界处，无法直接给出翻译结果。不过，这个句子的土耳其翻译可以这样写：\n\nEk olarak, yaşlıların birbirleriyle社会化和在美国生活中保持活跃参与的许多小组已经成立。\n但请注意，这里的“社会ize”在土耳其语中可能需要更自然的表达方式。一个更自然的翻译可以是：\n\nEk olarak, birçok grup kuruldu böylece yaşlılar birbirleriyle交界处，我会直接给出正确的翻译。\n\nEk olarak, birçok grup kuruldu böylece yaşlılar birbirleriyle temas kur"
+      }
+    ]
+  },
+  "test_2_metric_disagreement": {
+    "id": 44,
+    "en": "John can't speak French well.",
+    "tr": "John, Fransızcayı iyi konuşamıyor.",
+    "T=0.1": "John Fransızca iyi konuşamaz.",
+    "BLEU": 11.51,
+    "chrF": 56.64
+  },
+  "test_3_unseen_sentences": [
+    {
+      "category": "Everyday Sentence",
+      "en": "I forgot to charge my phone last night, so the battery is almost dead.",
+      "T=0.1": "Geçerkçe telefonumu şarj etmedim, bu yüzden bateri neredeyse ölüyor."
+    },
+    {
+      "category": "Technical Term",
+      "en": "The model suffers from catastrophic forgetting during supervised fine-tuning.",
+      "T=0.1": "Turkish: Tesadüfi küçük veri kümesine dayalı denetimli ağaçlandırma sırasında model kritik unutma sorunundan etkilenebilir. \n\nNote: The term \"catastrophic forgetting\" is a technical term in machine learning, and a direct translation might not always convey the exact meaning. The phrase \"kritik unutma\" is a common way to refer to \"catastrophic forgetting\" in Turkish. However, the sentence structure and wording can be adjusted based on the specific context or preference."
+    },
+    {
+      "category": "Idiom",
+      "en": "He finally bit the bullet and accepted the challenging job offer.",
+      "T=0.1": "Sonunda korkuyla karşılaştı ve zorlayıcı teklifi kabul etti."
+    }
+  ]
+}

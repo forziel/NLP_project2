@@ -1,0 +1,23 @@
+{
+  "scores": {
+    "T=0.1": {
+      "BLEU": 22.56,
+      "chrF": 50.14,
+      "METEOR": 46.57
+    },
+    "T=0.7": {
+      "BLEU": 24.2,
+      "chrF": 49.46,
+      "METEOR": 43.82
+    },
+    "T=1.2": {
+      "BLEU": 12.52,
+      "chrF": 43.97,
+      "METEOR": 38.94
+    }
+  },
+  "signatures": {
+    "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+    "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+  }
+}
