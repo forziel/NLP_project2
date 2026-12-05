@@ -18,6 +18,8 @@ records = saved_data["data"]
 def translate_live(en_text, temp):
     prompt = (
         "Translate the following English sentence into natural Turkish. "
+        # Output formatting constraint (removed during Section A1 ablation experiment to measure chatter impact)
+        "Output ONLY the Turkish translation. Do not add quotes, notes, or explanations.\n\n"
         
         f"English: {en_text}\n"
         "Turkish:"
